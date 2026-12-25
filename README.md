@@ -1,2 +1,6 @@
 # sandbox-vagl2
-Personal notes and small experiments
+
+Personal space for notes and small experiments.
+
+- Learning GitHub workflows
+- Open source exploration
